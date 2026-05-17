@@ -20,7 +20,9 @@
 Tuition provides individual focus on each student, <br>helping them understand topics better compared to crowded classrooms.<br>
 
 2. Doubt Clearing<br>
-
+<?php
+evho"bittu";
+?>
 Students can ask questions freely, and teachers can solve doubts immediately.<br>
 
 3. Better Understanding<br>
